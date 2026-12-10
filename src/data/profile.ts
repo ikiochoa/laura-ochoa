@@ -217,15 +217,14 @@ export const thinkers = [
   { name: 'Friedemann Schulz von Thun', note: '' },
 ];
 
-// My consulting business. The [brackets] are placeholders until Laura confirms the details.
-// TODO(Laura): business name, contact email and postal address as registered with the SVA.
+// My consulting business, as registered with the SVA.
 export const business = {
-  name: '[Business name]',
+  name: 'Ochoa Solutions',
   legalForm: 'Sole proprietorship (Einzelunternehmen)',
   owner: 'Laura Ochoa',
-  location: 'Zurich area, Switzerland',
-  address: '[Street and number], [Postcode] [Town], Switzerland',
-  email: '[hello@example.ch]',
+  location: 'Zürich, Switzerland',
+  address: 'Freilagerstrasse 99, 8047 Zürich, Switzerland',
+  email: 'iki.ochoa@gmail.com',
   since: 'November 2026',
   intro:
     'I help companies get more out of their data: from a first look at the numbers to a data team that runs on its own. I bring 15 years of product, data and leadership work, most recently co-leading data for Order Management at Digitec Galaxus.',
