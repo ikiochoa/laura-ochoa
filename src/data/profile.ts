@@ -5,7 +5,7 @@ export const profile = {
   greeting: 'hola, hello, hallo, ciao',
   headline: 'I build products with data, and collect ideas and books along the way.',
   intro:
-    "Product and data person in Zurich. I've led teams at Swisscom, notime and Digitec Galaxus, and I still love building things myself.",
+    "Independent data consultant in Zurich. I've led product and data teams at Swisscom, notime and Digitec Galaxus, and I still love building things myself.",
   home: 'Zurich, Switzerland',
   places: ['Mexico', 'Germany', 'the United States', 'Switzerland'],
   // Places we lived in our camper during the sabbatical, for months at a time.
@@ -127,10 +127,11 @@ export const chapters: Chapter[] = [
   },
   {
     number: 'Six',
-    title: 'The next chapter',
-    period: 'coming up',
+    title: 'Working on my own',
+    period: 'since November 2026',
     summary:
-      "I'm looking for my next role in product, data and leadership, in Zurich, on-site, hybrid or remote. If you know of something that fits, say hello.",
+      'I now work as an independent consultant from the Zurich area, helping companies with data, analytics and data teams.',
+    link: { href: 'services/', label: 'See what I offer' },
   },
 ];
 
@@ -214,4 +215,68 @@ export const hobbies = [
 export const thinkers = [
   { name: 'Gabor Maté', note: '' },
   { name: 'Friedemann Schulz von Thun', note: '' },
+];
+
+// My consulting business. The [brackets] are placeholders until Laura confirms the details.
+// TODO(Laura): business name, contact email and postal address as registered with the SVA.
+export const business = {
+  name: '[Business name]',
+  legalForm: 'Sole proprietorship (Einzelunternehmen)',
+  owner: 'Laura Ochoa',
+  location: 'Zurich area, Switzerland',
+  address: '[Street and number], [Postcode] [Town], Switzerland',
+  email: '[hello@example.ch]',
+  since: 'November 2026',
+  intro:
+    'I help companies get more out of their data: from a first look at the numbers to a data team that runs on its own. I bring 15 years of product, data and leadership work, most recently co-leading data for Order Management at Digitec Galaxus.',
+  languages: 'English, German and Spanish',
+};
+
+// What I offer as a consultant. Each service draws on a chapter of my story.
+// TODO(Laura): check the wording, and add or remove services.
+export const services = [
+  {
+    title: 'Data and analytics',
+    color: 'pink',
+    summary: 'Turn the data you already have into answers you can act on.',
+    items: [
+      'Analyses of a specific business question, start to finish',
+      'Dashboards and reporting that people actually use (Tableau and similar)',
+      'Data models and pipelines in BigQuery and Dataform',
+    ],
+    from: 'Digitec Galaxus, Swisscom',
+  },
+  {
+    title: 'Data team leadership',
+    color: 'teal',
+    summary: 'Build or reshape a data team that is ambitious, stable and psychologically safe.',
+    items: [
+      'Interim leadership of a data or analytics team',
+      'Team setup, roles and hiring across analytics, data science and engineering',
+      'Ways of working, priorities and less technical debt',
+    ],
+    from: 'Digitec Galaxus, notime',
+  },
+  {
+    title: 'Order management, finance and fraud data',
+    color: 'purple',
+    summary: 'Data and models for the processes behind every online order.',
+    items: [
+      'Order management and fulfilment metrics',
+      'Finance data: revenue, payments and reconciliation',
+      'Fraud detection, from rules to machine learning models',
+    ],
+    from: 'Digitec Galaxus',
+  },
+  {
+    title: 'Data products',
+    color: 'marigold',
+    summary: 'Shape a product around data or AI, from idea to something people use.',
+    items: [
+      'Product discovery and roadmaps for data and machine learning products',
+      'Bridging business, data and engineering teams',
+      'Prototypes to test an idea quickly',
+    ],
+    from: 'notime, Swisscom',
+  },
 ];

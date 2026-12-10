@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import { profile } from '../data/profile';
+import { profile, business } from '../data/profile';
 
 const fluent = profile.languages.filter((l) => !l.includes('learning'));
 const spoken = `${fluent.slice(0, -1).join(', ')} or ${fluent.at(-1)}`;
@@ -11,7 +11,8 @@ const spoken = `${fluent.slice(0, -1).join(', ')} or ${fluent.at(-1)}`;
     <p>
       I'm based in {profile.home} and happy to talk about product, data, or a good book, in {spoken}.
     </p>
-    <p>The easiest way to reach me is on <a href={profile.links.linkedin}>LinkedIn</a>.</p>
+    <p>For consulting work, write to <a href={`mailto:${business.email}`}>{business.email}</a> or see <a href={`${import.meta.env.BASE_URL}services/`}>my services</a>.</p>
+    <p>For everything else, the easiest way to reach me is on <a href={profile.links.linkedin}>LinkedIn</a>.</p>
   </section>
 </Base>
 
