@@ -1,0 +1,83 @@
+---
+import Base from '../layouts/Base.astro';
+import { profile, business } from '../data/profile';
+---
+<Base title="Privacy" description="What this website collects about visitors, and how to opt out.">
+  <section class="page-intro">
+    <p class="eyebrow">Privacy</p>
+    <h1>What this website knows about you</h1>
+    <p class="muted">Short version: almost nothing. There are no cookies, no ads and no tracking across websites.</p>
+  </section>
+
+  <div class="prose">
+    <h2>Visitor statistics</h2>
+    <p>
+      I use <a href="https://umami.is">Umami</a> to see how many people visit this site, which pages they read,
+      how long a visit lasts, and from which website or country (only the country, never the address) they come.
+      Umami does not use cookies, does not store your IP address, and does not follow you to other websites.
+      Every visit is counted anonymously, so I can never tell who you are. The numbers are kept by Umami Cloud
+      (Umami Software, Inc.) for six months and only I can see them.
+    </p>
+
+    <div class="optout" data-optout>
+      <p><strong>Don't want to be counted?</strong> <span data-optout-status>Your visits are counted anonymously.</span></p>
+      <button type="button" data-optout-button>Don't count my visits</button>
+      <p class="muted small">This is saved in this browser only. It works on every page of this site.</p>
+    </div>
+
+    <h2>Hosting and fonts</h2>
+    <p>
+      The site is hosted on GitHub Pages (GitHub, Inc.), which, like any web server, briefly sees your IP address
+      to send you the pages. The fonts come from Google Fonts, so your browser also asks Google's servers for them.
+    </p>
+
+    <h2>Who is responsible</h2>
+    <p>
+      {profile.name}, {business.address}.<br />
+      Questions, or want to know what data exists about you? Write to <a href={`mailto:${business.email}`}>{business.email}</a>.
+    </p>
+    <p class="muted small">Last updated December 2026.</p>
+  </div>
+</Base>
+
+<script is:inline>
+  // Umami skips counting while this key is set in the browser's local storage.
+  const KEY = 'umami.disabled';
+  const box = document.querySelector('[data-optout]');
+  const status = box.querySelector('[data-optout-status]');
+  const button = box.querySelector('[data-optout-button]');
+  const render = () => {
+    const off = localStorage.getItem(KEY) === '1';
+    status.textContent = off
+      ? 'Your visits in this browser are not counted.'
+      : 'Your visits are counted anonymously.';
+    button.textContent = off ? 'Count my visits again' : "Don't count my visits";
+  };
+  button.addEventListener('click', () => {
+    if (localStorage.getItem(KEY) === '1') localStorage.removeItem(KEY);
+    else localStorage.setItem(KEY, '1');
+    render();
+  });
+  render();
+</script>
+
+<style>
+  .optout {
+    border-left: 6px solid var(--accent);
+    background: var(--surface);
+    padding: 1rem 1.25rem;
+    margin: 1.5rem 0 2rem;
+  }
+  .optout p { margin: 0 0 0.75rem; }
+  .optout button {
+    font: inherit;
+    font-weight: 700;
+    color: var(--on-pink);
+    background: var(--accent);
+    border: 0;
+    padding: 0.6rem 1.1rem;
+    cursor: pointer;
+  }
+  .optout .small { margin: 0.75rem 0 0; }
+  .small { font-size: 0.9rem; }
+</style>
