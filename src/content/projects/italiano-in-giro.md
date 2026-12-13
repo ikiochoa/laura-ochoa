@@ -28,6 +28,7 @@ We love Italy, and Liguria above all. We go often and have many friends there, s
 
 - **Practice a little every day.** Words come back with spaced repetition, from multiple choice to listening to typing, with an Italian voice. Verbs have their own drill, and each tense appears at the level where the exam introduces it.
 - **Your own topics.** Type a topic, like renovating a flat or going to the doctor, and the app suggests a ready-made list or asks Claude to write one.
+- **Socratic learning.** Every level features several grammatic lessons with the socratic method, so that you can learn while reasoning. 
 - **Learn together.** Create a group and share its code. A teacher can give the group word lists and set a weekly challenge, and everyone races for points from Monday to Sunday.
 - **Levels are earned.** You move up once you know 80% of a level's words and verb forms.
 
