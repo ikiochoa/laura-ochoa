@@ -8,7 +8,7 @@ export const analytics = {
   umamiWebsiteId: '1975dd93-28a9-46ac-bca0-66701890fee3',
   scriptUrl: 'https://cloud.umami.is/script.js',
   // Visits are only counted on these addresses, so local test builds never show up.
-  // Add your own domain here when you move (lauraochoa.ch or lauraochoa.com are ready).
+  // lauraochoa.ch is the main address since December 2026; the others still work or redirect.
   domains: [
     'ikiochoa.github.io',
     'laura-ochoa.netlify.app',

@@ -1,12 +1,9 @@
 import { defineConfig } from 'astro/config';
 
-// The site is published in two places:
-// - GitHub Pages, as a project site, so every page lives under /laura-ochoa/.
-// - Netlify (laura-ochoa.netlify.app), which still builds from main and serves from the root.
-// Netlify sets NETLIFY=true during its builds, so we pick the matching address and base.
-const onNetlify = process.env.NETLIFY === 'true';
-
+// The site lives at its own address, https://lauraochoa.ch, served by GitHub Pages from the root.
+// public/CNAME tells GitHub Pages which domain belongs to the site.
+// Netlify (laura-ochoa.netlify.app) may still build from main; it also serves from the root, so it keeps working.
 export default defineConfig({
-  site: onNetlify ? 'https://laura-ochoa.netlify.app' : 'https://ikiochoa.github.io',
-  base: onNetlify ? '/' : '/laura-ochoa/',
+  site: 'https://lauraochoa.ch',
+  base: '/',
 });

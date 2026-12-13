@@ -2,7 +2,7 @@
 
 My personal space to tell people about who I am: my story, my work, and a garden of ideas, book notes and projects.
 
-Hosted on GitHub Pages at https://ikiochoa.github.io/laura-ochoa/, published by `.github/workflows/deploy.yml` whenever `main` changes.
+Live at https://lauraochoa.ch, hosted on GitHub Pages (domain registered at Infomaniak, set in `public/CNAME`), published by `.github/workflows/deploy.yml` whenever `main` changes.
 
 ## Where things live
 

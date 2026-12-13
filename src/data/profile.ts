@@ -219,7 +219,9 @@ export const thinkers = [
 
 // My consulting business, as registered with the SVA.
 export const business = {
-  name: 'Ochoa Solutions',
+  // Always written in full: never abbreviate to the initials.
+  name: 'Human Tech Compass',
+  officialName: 'Human Tech Compass, Laura Ochoa',
   legalForm: 'Sole proprietorship (Einzelunternehmen)',
   owner: 'Laura Ochoa',
   location: 'Zürich, Switzerland',
