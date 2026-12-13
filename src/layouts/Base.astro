@@ -1,5 +1,6 @@
 ---
 import { profile } from '../data/profile';
+import Analytics from '../components/Analytics.astro';
 
 interface Props {
   title?: string;
@@ -34,6 +35,8 @@ const section = nav.find((item) => current.startsWith(base + item.href));
       href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap"
       rel="stylesheet"
     />
+    {/* Private pages, like the bookshelf editor, are not counted. */}
+    {!noindex && <Analytics />}
   </head>
   <body data-accent={section?.accent ?? 'pink'}>
     <div class="stripe" aria-hidden="true">
@@ -61,6 +64,7 @@ const section = nav.find((item) => current.startsWith(base + item.href));
       <span class="links">
         <a href={`${base}services/`}>Services</a>
         <a href={`${base}projects/this-website/`}>About this website</a>
+        <a href={`${base}privacy/`}>Privacy</a>
         <a href={profile.links.linkedin}>LinkedIn</a>
         <a href={profile.links.github}>GitHub</a>
       </span>

@@ -6,6 +6,8 @@ export const profile = {
   headline: 'I build products with data, and collect ideas and books along the way.',
   intro:
     "Independent data consultant in Zurich. I've led product and data teams at Swisscom, notime and Digitec Galaxus, and I still love building things myself.",
+  // My private address, for everything that isn't business.
+  email: 'iki.ochoa@gmail.com',
   home: 'Zurich, Switzerland',
   places: ['Mexico', 'Germany', 'the United States', 'Switzerland'],
   // Places we lived in our camper during the sabbatical, for months at a time.
@@ -217,15 +219,17 @@ export const thinkers = [
   { name: 'Friedemann Schulz von Thun', note: '' },
 ];
 
-// My consulting business. The [brackets] are placeholders until Laura confirms the details.
-// TODO(Laura): business name, contact email and postal address as registered with the SVA.
+// My consulting business, as registered with the SVA.
 export const business = {
-  name: '[Business name]',
+  // Always written in full: never abbreviate to the initials.
+  name: 'Human Tech Compass',
+  officialName: 'Human Tech Compass, Laura Ochoa',
   legalForm: 'Sole proprietorship (Einzelunternehmen)',
   owner: 'Laura Ochoa',
-  location: 'Zurich area, Switzerland',
-  address: '[Street and number], [Postcode] [Town], Switzerland',
-  email: '[hello@example.ch]',
+  location: 'Zürich, Switzerland',
+  address: 'Freilagerstrasse 99, 8047 Zürich, Switzerland',
+  // Work address, on the Human Tech Compass domain (mail hosted at Infomaniak).
+  email: 'ochoa@humantechcompass.com',
   since: 'November 2026',
   intro:
     'I help companies get more out of their data: from a first look at the numbers to a data team that runs on its own. I bring 15 years of product, data and leadership work, most recently co-leading data for Order Management at Digitec Galaxus.',

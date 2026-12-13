@@ -14,7 +14,11 @@ stack:
   - name: GitHub Actions
     role: Checks that the site still builds before anything is merged, and publishes every merged change.
   - name: GitHub Pages
-    role: Hosts the site for free, as plain static pages.
+    role: Hosts the site for free, as plain static pages, at my own address lauraochoa.ch.
+  - name: Infomaniak
+    role: A Swiss company where I registered the lauraochoa.ch domain. Its DNS settings point the address to GitHub Pages.
+  - name: Umami
+    role: Counts visits without cookies or personal data, so I can see which pages people read. Only I can see the numbers.
   - name: Claude Code
     role: My building partner. I describe what I want, and we design and build it together.
 ---
