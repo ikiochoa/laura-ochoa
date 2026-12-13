@@ -17,6 +17,7 @@ import baricharaValley from '../assets/sabbatical/barichara-valley.jpg';
 import monahans from '../assets/sabbatical/monahans-sand-hills.jpg';
 import goblinValley from '../assets/sabbatical/goblin-valley.jpg';
 import slotCanyon from '../assets/sabbatical/slot-canyon.jpg';
+import basqueCountry from '../assets/sabbatical/basque-country.jpg';
 
 export type CountryCode = 'CH' | 'IT' | 'FR' | 'ES' | 'PT' | 'AT' | 'CO' | 'US' | 'MX' | 'DE';
 
@@ -48,7 +49,12 @@ export const highlights: { place: string; country: CountryCode; at: [number, num
     at: [37.1, -3.4],
     photo: { src: sierraNevada, alt: 'The snowy peaks of the Sierra Nevada above green hills and a turquoise reservoir.' },
   },
-  { place: 'The Basque Country', country: 'ES', at: [42.9, -2.03] },
+  {
+    place: 'The Basque Country',
+    country: 'ES',
+    at: [42.9, -2.03],
+    photo: { src: basqueCountry, alt: 'A mountain road winding down in hairpin bends towards a green valley under a blue sky.' },
+  },
   {
     place: 'Colombia',
     country: 'CO',
