@@ -5,7 +5,7 @@ export const profile = {
   greeting: 'hola, hello, hallo, ciao',
   headline: 'I build products with data, and collect ideas and books along the way.',
   intro:
-    "Independent data consultant in Zurich. I've led product and data teams at Swisscom, notime and Digitec Galaxus, and I still love building things myself.",
+    "Independent data and tech consultant in Zurich. I've led product and data teams at Swisscom, notime and Digitec Galaxus, and I still love building things myself.",
   // My private address, for everything that isn't business.
   email: 'iki.ochoa@gmail.com',
   home: 'Zurich, Switzerland',
@@ -66,7 +66,7 @@ export const chapters: Chapter[] = [
         title: 'Product Manager, Sonar',
         org: 'Swisscom, AI & Machine Learning Group',
         period: '2016 – 2018',
-        note: 'A B2B product that uses natural language processing to understand customer feedback.',
+        note: 'A B2B product that used natural language processing to understand customer feedback.',
       },
       {
         title: 'Technology Manager, Interact',
@@ -92,16 +92,25 @@ export const chapters: Chapter[] = [
     number: 'Three',
     title: 'Building a product at notime',
     period: '2018 – 2021',
-    summary: 'From data science to leading product.',
+    summary: 'Led the team that scaled automatic route creation during Covid.',
     roles: [
-      { title: 'Chief Product Officer', org: 'notime', period: '2020 – 2021' },
+      { 
+        title: 'Chief Product Officer', 
+        org: 'notime', 
+        period: '2020 – 2021', 
+        note: 'Restructured how product teams worked to achieve value in an efficient and data-driven way.',
+      },
       {
         title: 'Senior Technical Product Owner',
         org: 'notime',
         period: '2018 – 2020',
         note: 'My team owned the dynamic tour generation software, both logic and UI.',
       },
-      { title: 'Data Scientist, Digital and New Business', org: 'link.one', period: '2018' },
+      { 
+        title: 'Data Scientist, Digital and New Business', 
+        org: 'link.one', 
+        period: '2018' 
+      },
     ],
   },
   {
@@ -132,7 +141,7 @@ export const chapters: Chapter[] = [
     title: 'Working on my own',
     period: 'since November 2026',
     summary:
-      'I now work as an independent consultant from the Zurich area, helping companies with data, analytics and data teams.',
+      'Currently working as an independent tech consultant from the Zurich area, helping companies build products using data and human understanding.',
     link: { href: 'services/', label: 'See what I offer' },
   },
 ];
@@ -141,7 +150,12 @@ export const chapters: Chapter[] = [
 export const skills = [
   {
     area: 'Product',
-    items: ['Product management, from product owner to CPO', 'Turning new technology into B2B products', 'Agile teams'],
+    items: [
+      'Product management, from product owner to CPO', 
+      'Turning new technology into B2B products', 
+      'Agile teams',
+      'Stakeholder management',
+    ],
   },
   {
     area: 'Data',
@@ -159,6 +173,7 @@ export const skills = [
       'Building ambitious, psychologically safe teams',
       'Hiring across analytics, data science and engineering',
       'Scouting technology and partners',
+      'Communication',
     ],
   },
 ];
@@ -187,18 +202,18 @@ export const excitedAbout = [
 ];
 
 // TODO(Laura): what you would dream of doing next.
-export const dreamNext = 'Being written.';
+export const dreamNext = 'Being written as you read this.';
 
 // What I believe about the times we live in.
 export const beliefs = [
   'We are living in extremely exciting times, and we might look back on them in awe.',
-  'Critical thinking, communication and empathy will become extremely important for everyone.',
+  'Critical thinking, communication, empathy, curiosity, ability to learn and flexibility are extremely important for everyone.',
 ];
 
 export const hobbies = [
   {
     name: 'Reading',
-    note: 'Books feed my thinking. All of them live on my bookshelf.',
+    note: 'Books feed my thinking. Many of them live on my bookshelf.',
     link: { href: 'philosophy/bookshelf/', label: 'See my bookshelf' },
   },
   {
@@ -223,7 +238,7 @@ export const thinkers = [
 export const business = {
   // Always written in full: never abbreviate to the initials.
   name: 'Human Tech Compass',
-  officialName: 'Human Tech Compass, Laura Ochoa',
+  officialName: 'Human Tech Compass, by Laura Ochoa',
   legalForm: 'Sole proprietorship (Einzelunternehmen)',
   owner: 'Laura Ochoa',
   location: 'Zürich, Switzerland',
@@ -232,8 +247,8 @@ export const business = {
   email: 'ochoa@humantechcompass.com',
   since: 'November 2026',
   intro:
-    'I help companies get more out of their data: from a first look at the numbers to a data team that runs on its own. I bring 15 years of product, data and leadership work, most recently co-leading data for Order Management at Digitec Galaxus.',
-  languages: 'English, German and Spanish',
+    'I help companies get more out of their teams. I bring 15 years of product, data and leadership work, most recently co-leading a data team for Order Management at Digitec Galaxus.',
+  languages: 'English, German, Spanish and some Italian',
 };
 
 // What I offer as a consultant. Each service draws on a chapter of my story.
@@ -245,32 +260,21 @@ export const services = [
     summary: 'Turn the data you already have into answers you can act on.',
     items: [
       'Analyses of a specific business question, start to finish',
-      'Dashboards and reporting that people actually use (Tableau and similar)',
-      'Data models and pipelines in BigQuery and Dataform',
+      'Dashboards and reporting that people actually use',
+      'Asking the right questions',
     ],
     from: 'Digitec Galaxus, Swisscom',
   },
   {
-    title: 'Data team leadership',
+    title: 'Data or product team leadership',
     color: 'teal',
-    summary: 'Build or reshape a data team that is ambitious, stable and psychologically safe.',
+    summary: 'Build or reshape a team that is ambitious, stable and psychologically safe.',
     items: [
       'Interim leadership of a data or analytics team',
       'Team setup, roles and hiring across analytics, data science and engineering',
       'Ways of working, priorities and less technical debt',
     ],
     from: 'Digitec Galaxus, notime',
-  },
-  {
-    title: 'Order management, finance and fraud data',
-    color: 'purple',
-    summary: 'Data and models for the processes behind every online order.',
-    items: [
-      'Order management and fulfilment metrics',
-      'Finance data: revenue, payments and reconciliation',
-      'Fraud detection, from rules to machine learning models',
-    ],
-    from: 'Digitec Galaxus',
   },
   {
     title: 'Data products',
