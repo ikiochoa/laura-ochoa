@@ -236,9 +236,8 @@ export const thinkers = [
 
 // My consulting business, as registered with the SVA.
 export const business = {
-  // Always written in full: never abbreviate to the initials.
-  name: 'Human Tech Compass',
-  officialName: 'Human Tech Compass, by Laura Ochoa',
+  // Laura's rule: always written in full as "Human Tech Compass, by Laura Ochoa", never as initials.
+  name: 'Human Tech Compass, by Laura Ochoa',
   legalForm: 'Sole proprietorship (Einzelunternehmen)',
   owner: 'Laura Ochoa',
   location: 'Zürich, Switzerland',
