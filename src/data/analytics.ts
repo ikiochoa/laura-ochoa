@@ -14,7 +14,5 @@ export const analytics = {
     'laura-ochoa.netlify.app',
     'lauraochoa.ch',
     'www.lauraochoa.ch',
-    'lauraochoa.com',
-    'www.lauraochoa.com',
   ],
 };
