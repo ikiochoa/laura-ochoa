@@ -1,0 +1,13 @@
+---
+import { analytics } from '../data/analytics';
+const { umamiWebsiteId, scriptUrl, domains } = analytics;
+---
+{umamiWebsiteId && (
+  <script
+    is:inline
+    defer
+    src={scriptUrl}
+    data-website-id={umamiWebsiteId}
+    data-domains={domains.join(',')}
+  ></script>
+)}
