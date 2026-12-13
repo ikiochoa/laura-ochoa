@@ -18,6 +18,7 @@ import monahans from '../assets/sabbatical/monahans-sand-hills.jpg';
 import goblinValley from '../assets/sabbatical/goblin-valley.jpg';
 import slotCanyon from '../assets/sabbatical/slot-canyon.jpg';
 import basqueCountry from '../assets/sabbatical/basque-country.jpg';
+import colorado from '../assets/sabbatical/colorado.jpg';
 
 export type CountryCode = 'CH' | 'IT' | 'FR' | 'ES' | 'PT' | 'AT' | 'CO' | 'US' | 'MX' | 'DE';
 
@@ -67,7 +68,12 @@ export const highlights: { place: string; country: CountryCode; at: [number, num
     at: [38.57, -109.55],
     photo: { src: shaferTrail, alt: 'The Shafer Trail switchbacks winding down red canyon walls near Moab.' },
   },
-  { place: 'Colorado', country: 'US', at: [39.16, -108.73] },
+  {
+    place: 'Colorado',
+    country: 'US',
+    at: [39.16, -108.73],
+    photo: { src: colorado, alt: 'Red rock towers and canyon walls above a wide green valley, with mountains on the horizon.' },
+  },
 ];
 
 export type Part = {
