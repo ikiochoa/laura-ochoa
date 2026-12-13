@@ -28,6 +28,6 @@ stack:
 
 Some decisions deserve more than one perspective. I describe a decision, and three to five voices answer, each from its own lens: body, mind, emotion and systems. Then I reply, ask for a summary of where they agree and where they clash, and save the conversation to come back to later.
 
-The council has 27 voices inspired by thinkers who shaped me, among them Gabor Maté, Friedemann Schulz von Thun, Esther Perel, Irvin Yalom, Daniel Kahneman and Thich Nhat Hanh. Each one is built from their published ideas and from the passages I highlighted in their books. They are not those people, and nothing they say is medical, legal or financial advice.
+The council has over 30 voices inspired by thinkers who shaped me, among them Gabor Maté, Friedemann Schulz von Thun, Esther Perel, Irvin Yalom, Daniel Kahneman and Thich Nhat Hanh. Each one is built from their published ideas and from the passages I highlighted in their books. They are not those people, and nothing they say is medical, legal or financial advice.
 
 The council is invite-only: you sign in with Google and need an invite link from someone who is already a member.
