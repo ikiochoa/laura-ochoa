@@ -34,7 +34,7 @@ import { profile, business } from '../data/profile';
     <h2>Who is responsible</h2>
     <p>
       {profile.name}, {business.address}.<br />
-      Questions, or want to know what data exists about you? Write to <a href={`mailto:${business.email}`}>{business.email}</a>.
+      Questions, or want to know what data exists about you? Write to <a href={`mailto:${profile.email}`}>{profile.email}</a>.
     </p>
     <p class="muted small">Last updated December 2026.</p>
   </div>
